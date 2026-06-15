@@ -74,7 +74,7 @@ end
 
 gem "devise", "~> 5.0"
 
-gem "ruby_llm", "~> 1.15"
+gem "ruby_llm", "~> 1.16"
 gem "countries", require: "countries"
 gem "geocoder"
 gem "cloudinary"
